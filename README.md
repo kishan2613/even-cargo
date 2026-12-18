@@ -35,7 +35,10 @@ The frontend uses React, Vite, and plain CSS.
 
 | File | What to edit |
 | --- | --- |
-| [src/App.jsx](src/App.jsx) | Page sections, navigation, footer, contact links, image URLs, and map locations. |
+| [src/App.jsx](src/App.jsx) | Route selection and the shared site layout. |
+| [src/pages](src/pages) | Homepage and Impact page sections and image URLs. |
+| [src/components](src/components) | Shared navigation, footer, buttons, sections, photography, and footprint map. |
+| [src/contact.js](src/contact.js) | Contact and partnership email links. |
 | [src/content.js](src/content.js) | Areas of work, impact findings, employment model, inclusion projects, and story names and locations. |
 | [src/index.css](src/index.css) and [src/App.css](src/App.css) | Site colours, typography, component styles, and responsive layouts. |
 | [index.html](index.html) and [public/even-cargo-icon.svg](public/even-cargo-icon.svg) | Page metadata and favicon. |
