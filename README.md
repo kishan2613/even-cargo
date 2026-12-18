@@ -1,16 +1,48 @@
-# React + Vite
+﻿# Even Cargo
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Even Cargo works to create dignified employment opportunities for women in India's logistics, delivery, and wider gig economy. This website explains how the organisation connects women to mobility, skills, and employment, and shares what it has learned since 2016.
 
-Currently, two official plugins are available:
+## Pages
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Route | What visitors can find |
+| --- | --- |
+| `/` | Even Cargo's ten-year journey, headline impact figures, employment philosophy, areas of work, and partnership links. |
+| `/impact` | Placement and retention figures, a map of selected cities, findings on mobility and employment, the six-step employment model, Mahila Rozgar Maah campaign reach, inclusion projects, and the women's story listing. |
 
-## React Compiler
+The Impact page reports campaign mobilisation reach separately from job placements.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the Oxlint configuration
+Use Node.js 22.12 or later, or Node.js 20.19.x or later within the Node 20 release line. Run these commands from the directory containing `package.json`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. No environment variables are required. The externally hosted photos, logo, and OpenStreetMap embed require internet access to display.
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the Vite development server with hot reload. |
+| `npm run lint` | Check the source with Oxlint. |
+| `npm run build` | Generate the production site in `dist/`. |
+| `npm run preview` | Serve the production build locally after running the build. |
+
+## Edit the site
+
+The frontend uses React, Vite, and plain CSS.
+
+| File | What to edit |
+| --- | --- |
+| [src/App.jsx](src/App.jsx) | Page sections, navigation, footer, contact links, image URLs, and map locations. |
+| [src/content.js](src/content.js) | Areas of work, impact findings, employment model, inclusion projects, and story names and locations. |
+| [src/index.css](src/index.css) and [src/App.css](src/App.css) | Site colours, typography, component styles, and responsive layouts. |
+| [index.html](index.html) and [public/even-cargo-icon.svg](public/even-cargo-icon.svg) | Page metadata and favicon. |
+| [vercel.json](vercel.json) | Vercel routing for direct visits to client-side routes. |
+
+## Deploy to Vercel
+
+1. Import the repository and set **Root Directory** to the folder containing `package.json` and `vercel.json`. If you import the parent repository, choose `Frontend`.
+2. Use the **Vite** framework preset. The build command is `npm run build` and the output directory is `dist`.
+3. After deploying, open `/impact` directly and refresh it. The rewrite in `vercel.json` serves `index.html` so React can render the Impact page at that URL. [Vercel's Vite guide](https://vercel.com/docs/frameworks/frontend/vite)
