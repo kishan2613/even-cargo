@@ -16,20 +16,10 @@ The Impact page reports campaign mobilisation reach separately from job placemen
 Use Node.js 22.12 or later, or Node.js 20.19.x or later within the Node 20 release line. Run these commands from the directory containing `package.json`.
 
 ```sh
-npm ci
+npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite. No environment variables are required. The externally hosted photos, logo, and OpenStreetMap embed require internet access to display.
-
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Start the Vite development server with hot reload. |
-| `npm run lint` | Check the source with Oxlint. |
-| `npm run build` | Generate the production site in `dist/`. |
-| `npm run preview` | Serve the production build locally after running the build. |
-
-## Edit the site
 
 The frontend uses React, Vite, and plain CSS.
 
@@ -43,9 +33,3 @@ The frontend uses React, Vite, and plain CSS.
 | [src/index.css](src/index.css) and [src/App.css](src/App.css) | Site colours, typography, component styles, and responsive layouts. |
 | [index.html](index.html) and [public/even-cargo-icon.svg](public/even-cargo-icon.svg) | Page metadata and favicon. |
 | [vercel.json](vercel.json) | Vercel routing for direct visits to client-side routes. |
-
-## Deploy to Vercel
-
-1. Import the repository and set **Root Directory** to the folder containing `package.json` and `vercel.json`. If you import the parent repository, choose `Frontend`.
-2. Use the **Vite** framework preset. The build command is `npm run build` and the output directory is `dist`.
-3. After deploying, open `/impact` directly and refresh it. The rewrite in `vercel.json` serves `index.html` so React can render the Impact page at that URL. [Vercel's Vite guide](https://vercel.com/docs/frameworks/frontend/vite)
