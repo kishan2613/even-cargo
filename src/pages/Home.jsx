@@ -5,18 +5,14 @@ import { Cards, Section, Stats } from '../components/Section'
 
 export function Home() {
   return <>
-    <section className="hero"><div className="wrap split">
-      <div>
+    <section className="hero">
+      <img className="home-banner" src="https://webfiles.amrita.edu/2025/12/women-empowerment.jpg" alt="" fetchPriority="high" />
+      <div className="wrap hero-content">
         <h1>Empowering Women. <em>Delivering Change.</em></h1>
         <p className="lead">Making the Gig Economy Work for Women.</p>
-        <p>Since 2016, we have been working to create dignified employment opportunities for women in India’s logistics and delivery ecosystem.</p>
-        <p>We believe every woman deserves the opportunity to work, earn and build an independent future.</p>
         <Actions />
       </div>
-      <div className="photo home-banner">
-        <img src="https://webfiles.amrita.edu/2025/12/women-empowerment.jpg" alt="" fetchPriority="high" />
-      </div>
-    </div></section>
+    </section>
 
     <Section label="Our Impact" title="Ten Years. Countless Journeys." tone="orange home-impact">
       <div className="split">
